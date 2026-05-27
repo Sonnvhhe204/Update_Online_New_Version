@@ -1,0 +1,22 @@
+# --- Python Bytecode (Thư mục rác tự sinh) ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment (Nếu sau này bạn có dùng venv) ---
+venv/
+.venv/
+env/
+
+# --- Editor settings (Cấu hình riêng của VS Code) ---
+.vscode/
+
+# --- Database (File dữ liệu SQLite local - Quan trọng) ---
+*.db
+*.sqlite3
+
+# --- Build & Releases (Sản phẩm đóng gói đầu ra) ---
+releases/
+dist/
+build/
+*.egg-info/
